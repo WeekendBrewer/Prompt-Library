@@ -1,6 +1,6 @@
 # Briefcase: GitHub Pages prompt library
 
-The public, read-only website is in `docs/index.html`. Its only data file is `docs/prompts.csv`, which contains 30 sample legal prompts. A separate download, `private-prompt-editor.html`, lets designated editors work locally. Keep that HTML file outside the public repository.
+The public, read-only website is in `docs/index.html`. Its only data file is `docs/prompts.csv`, which contains sample legal prompts. A separate download, `private-prompt-editor.html`, lets designated editors work locally. Keep that HTML file outside the public repository.
 
 ## Publish the viewer
 
